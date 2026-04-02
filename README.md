@@ -1,2 +1,2 @@
-# Minesweeper
-Školní projekt využívající knihovnu Pygame
+Minesweeper
+A small school project using the library pygame
