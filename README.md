@@ -1,2 +1,3 @@
-Minesweeper
-A small school project using the library pygame
+# Minesweeper
+
+A small school project using the pygame library.
